@@ -21,5 +21,5 @@ To reset the counter:
 python3 space_counter.py --reset
 ```
 
-The reset command requires two exact typed confirmations before it writes the
+The reset command requires one exact typed confirmation before it writes the
 counter back to zero.

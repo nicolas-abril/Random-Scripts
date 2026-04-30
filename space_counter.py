@@ -35,13 +35,8 @@ def save_count(count: int) -> None:
 
 
 def reset_count() -> int:
-    first = input('Type "reset counter" to continue: ')
-    if first != "reset counter":
-        print("Reset cancelled.")
-        return 1
-
-    second = input('Reconfirm by typing "reset counter to zero": ')
-    if second != "reset counter to zero":
+    confirmation = input('Type "reset counter" to confirm: ')
+    if confirmation != "reset counter":
         print("Reset cancelled.")
         return 1
 
@@ -85,7 +80,7 @@ def main() -> int:
     parser.add_argument(
         "--reset",
         action="store_true",
-        help="reset the saved counter after two exact confirmations",
+        help="reset the saved counter after exact confirmation",
     )
     args = parser.parse_args()
 
